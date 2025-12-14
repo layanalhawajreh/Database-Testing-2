@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-14T18:57:12 EET" name="Default suite" finished-at="2025-12-14T18:57:26 EET" duration-ms="13984">
+    <groups>
+    </groups>
+    <test started-at="2025-12-14T18:57:12 EET" name="Default test" finished-at="2025-12-14T18:57:26 EET" duration-ms="13984">
+      <class name="database2.database2">
+        <test-method is-config="true" signature="startUp()[pri:0, instance:database2.database2@101639ae]" started-at="2025-12-14T18:57:12 EET" name="startUp" finished-at="2025-12-14T18:57:16 EET" duration-ms="3914" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startUp -->
+        <test-method is-config="true" signature="thisissomthingthatRunBeforeEachTest()[pri:0, instance:database2.database2@101639ae]" started-at="2025-12-14T18:57:16 EET" name="thisissomthingthatRunBeforeEachTest" finished-at="2025-12-14T18:57:16 EET" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- thisissomthingthatRunBeforeEachTest -->
+        <test-method signature="ReadTheDatafromDataBase()[pri:1, instance:database2.database2@101639ae]" started-at="2025-12-14T18:57:16 EET" name="ReadTheDatafromDataBase" finished-at="2025-12-14T18:57:17 EET" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ReadTheDatafromDataBase -->
+        <test-method is-config="true" signature="thisissomthingthatRunBeforeEachTest()[pri:0, instance:database2.database2@101639ae]" started-at="2025-12-14T18:57:17 EET" name="thisissomthingthatRunBeforeEachTest" finished-at="2025-12-14T18:57:17 EET" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- thisissomthingthatRunBeforeEachTest -->
+        <test-method signature="fillthedatainTheElement()[pri:2, instance:database2.database2@101639ae]" started-at="2025-12-14T18:57:17 EET" name="fillthedatainTheElement" finished-at="2025-12-14T18:57:26 EET" duration-ms="9865" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillthedatainTheElement -->
+        <test-method is-config="true" signature="Afterlogin()[pri:0, instance:database2.database2@101639ae]" started-at="2025-12-14T18:57:26 EET" name="Afterlogin" finished-at="2025-12-14T18:57:26 EET" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Afterlogin -->
+      </class> <!-- database2.database2 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
